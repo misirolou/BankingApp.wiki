@@ -19,6 +19,7 @@ Tool used will be:
 * GitHub extension on Visual studio (quick and easy to use, adding commits when needed)
 * AVD - Android Virtual Device (better and faster than Visual studios android emulator)
 * Android SDK (make sure this is updated every time; developing only from version 4 to most recent at the time of making this app)
+* Syncfusion - Containg a number of libraries usefull to make charts, datagrids, etc... I am using a test version of these libraries if needed you may have to pay to use these fantastic features.
  
 
 
